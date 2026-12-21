@@ -26,6 +26,9 @@ _Be sure to check my [github profile](https://github.com/MarcAlx)._
 
 _You can find all my tutorials on [my ifixit.com page](https://www.ifixit.com/User/4096469/Marc_Alx)._
 
+- **iPod Mini hard drive replacement by micro SD card** / 
+Changer le disque dur par une carte micro SD sur un iPod Mini — [[🇫🇷](https://fr.ifixit.com/Tutoriel/Changer+le+disque+dur+par+une+carte+micro+SD+sur+un+iPod+Mini/255841)] [[🇺🇸](https://www.ifixit.com/Guide/iPod+Mini+hard+drive+replacement+by+micro+SD+card/255841)] [[pdf 🇫🇷](./contents/guide_255841_fr.pdf)] [[pdf 🇺🇸](./contents/guide_255841_en.pdf)]
+
 - **iPod 4th generation or Photo hard drive replacement by micro SD card** / Changer le disque dur par une carte micro SD sur un iPod 4e génération ou Photo — [[🇫🇷](https://fr.ifixit.com/Tutoriel/Changer+le+disque+dur+par+une+carte+micro+SD+sur+un+iPod+4e+génération+ou+Photo/148097)] [[🇺🇸](https://www.ifixit.com/Guide/iPod+4th+generation+or+Photo+hard+drive+replacement+by+micro+SD+card/148097)] [[pdf 🇫🇷](./contents/guide_148097_fr.pdf)] [[pdf 🇺🇸](./contents/guide_148097_en.pdf)]
 
 - **Installation of the 8BitDo Mod Kit for Original N64 Controller** / Installation du Mod Kit 8BitDo pour manette N64 — [[🇫🇷](https://fr.ifixit.com/Tutoriel/Installation+du+Mod+Kit+8BitDo+pour+manette+N64/183460)] [[🇺🇸](https://www.ifixit.com/Guide/Installation+of+the+8BitDo+Mod+Kit+for+Original+N64+Controller/183460)] [[pdf 🇫🇷](./contents/guide_183460_fr.pdf)] [[pdf 🇺🇸](./contents/guide_183460_en.pdf)]
