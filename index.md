@@ -60,6 +60,13 @@ Changer le disque dur par une carte micro SD sur un iPod Mini — [[🇫🇷](ht
   **Platform:** macOS  
   **Links:** [[download](https://github.com/MarcAlx/Location-Sender-for-Xcode-Simulator/releases)] [[github](https://github.com/MarcAlx/Location-Sender-for-Xcode-Simulator)]
 
+- 🎹 [model:re:cycles](https://github.com/MarcAlx/model-re-cycles)
+
+   _A firmware mod for the [Elektron Model:Cycles](https://www.elektron.se/explore/modelcycles) groove box._ 
+
+  **Tech:** Agentic coding using AI Agents, python, C, ASM
+  **Links:** [[model:re:cycles](https://github.com/MarcAlx/model-re-cycles)] 
+
 - ⚡️ [swift-event](https://github.com/MarcAlx/swift-event)
 
    _Swift classes to ease observer pattern implementation in Swift inspired by C# events._ 
